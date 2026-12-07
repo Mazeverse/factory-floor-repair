@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://factory-floor-repair.vercel.app/sitemap.xml
